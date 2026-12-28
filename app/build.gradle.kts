@@ -1,20 +1,21 @@
-plugins {
-    id("com.android.application")
-    id("org.jetbrains.kotlin.android")
-}
-
 android {
     namespace = "com.example.k40autoscroll"
     compileSdk = 35
+
     defaultConfig {
         applicationId = "com.example.k40autoscroll"
         minSdk = 26
-        targetSdk = 32
+        targetSdk = 35
         versionCode = 1
         versionName = "1.0"
     }
+
     compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
 }
+
+kotlin {
+    jvmToolchain(17)
 }
